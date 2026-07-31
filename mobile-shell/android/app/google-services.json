@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466943584586",
+    "project_id": "management-grade",
+    "storage_bucket": "management-grade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466943584586:android:6f8201bc5ea2fc01d779b3",
+        "android_client_info": {
+          "package_name": "com.yourorg.grademaster.grademaster_shell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWxXFdnP57nf40g2qfZE_9tajxRsnND30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

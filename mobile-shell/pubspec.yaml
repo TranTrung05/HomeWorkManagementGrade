@@ -1,0 +1,46 @@
+name: grademaster_shell
+description: GradeMaster Flutter Shell (WebView wrapper for React/PWA web app)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebView để nhúng web app React/PWA
+  flutter_inappwebview: ^6.1.5
+
+  # Push Notification
+  firebase_core: ^3.4.0
+  firebase_messaging: ^15.1.0
+  flutter_local_notifications: ^17.2.2
+
+  # Lưu token/secure storage cho Native Bridge Auth
+  flutter_secure_storage: ^9.2.2
+
+  # GPS
+  geolocator: ^13.0.1
+  permission_handler: ^11.3.1
+
+  # Camera
+  image_picker: ^1.1.2
+
+  # Splash / app icon (tối ưu build)
+  flutter_native_splash: ^2.4.1
+  flutter_launcher_icons: ^0.13.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

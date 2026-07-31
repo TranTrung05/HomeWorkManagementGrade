@@ -1,0 +1,18 @@
+<!--
+  ĐÂY LÀ FILE THAM KHẢO — sau khi chạy `flutter create .`, Flutter sẽ tự sinh
+  android/app/src/main/AndroidManifest.xml đầy đủ. Bạn chỉ cần COPY các thẻ
+  <uses-permission> bên dưới vào NGAY TRƯỚC thẻ <application> trong file đó.
+-->
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+<!--
+  Trong thẻ <application ...> nhớ thêm (nếu chưa có, để WebView load được
+  HTTP thường khi demo local, ví dụ http://10.0.2.2:3000):
+  android:usesCleartextTraffic="true"
+-->
